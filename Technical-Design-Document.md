@@ -49,7 +49,7 @@ Incremental game dibuat dengan menggunakan Unity2D game engine, dengan mengimple
 |**Audio (SFX)**|.wav|Sound effects used in game|
 
 ## **2.5 Technical Code**
-**2.5.1 Technical Spesification**
+###**2.5.1 Technical Spesification**
 |**Type**|**Description**|
 |---|---|
 |**Platform**|Android Mobile|
@@ -97,5 +97,23 @@ Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebu
 # **6 Reusable Codes**
 ## **6.1 Modul User Progress Data**
 ### **6.1.1 Description**
-<p> Modul ini digunakan untuk menyimpan progress permainan pengguna dengan menentukan progress apa yang ingin disimpan.
+Modul ini digunakan untuk menyimpan progress permainan pengguna dengan menentukan progress apa yang ingin disimpan.
 <br>Modul ini terdiri dari class bernama UserProgressData.cs
+### **6.1.2 How to Use**
+Untuk menggunakan modul ini, perlu ditentukan progress yang ingin disimpan. Kemudian, deklarasi variabel dalam class UserProgressData. Setelah itu, class UserProgressData dapat dipanggil, kemudian buat objek baru dari class tersebut. Objek yang sudah dibuat dapat digunakan sebagai objek yang menampung progress permainan.
+
+## **6.2 Modul User Data Manager**
+### **6.2.1 Description**
+Modul ini digunakan untuk mengatur atau memanage data progress user pada script UserProgressData. Modul ini juga yang mengatur bagaimana progress user disimpan ke cloud. 
+<br>Modul ini terdiri dari class bernama UserDataManager.cs
+### **6.2.2 How to Use**
+Untuk menggunakan modul ini, buat sebuah key di dalam class sebagai key data yang disimpan. Kemudian pada modul yang digunakan untuk mengatur gameplay seperti GameManager, ganti variabel progress pemain yang ingin disimpan dengan mengubahnya menjadi nama modul UserDataManager.
+
+## **6.3 Modul Analytics**
+### **6.3.1 Description**
+Modul ini digunakan untuk menyimpan history event dan user properties. Event digunakan sebagai data atau history ketika player melakukan suatu hal yang memiliki insight untuk developer. Sedangkan User Properties merupakan properti atau atribut yang melekat pada player selama progress player memainkan game tersebut dan lebih sering ditembakkan, tidak seperti event yang hanya sesekali.
+<br>Modul ini terdiri dari class bernama AnalyticsManager.cs
+### **6.3.2 How to Use**
+
+# 7 Other Notes
+*Notes lain yang perlu dicatat dalam project yang ada.*
