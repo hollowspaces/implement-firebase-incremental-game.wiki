@@ -63,3 +63,39 @@ Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebu
 
 ## **4 Technical Design**
 ### **4.1 Class Diagram**
+![Class Diagram](https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/class-diagram-incremental-game.png)
+### **4.2 Activity Diagram**
+![Activity Diagram](https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-incremental-game.png)
+
+## **5 Administrative Data**
+### **5.1 Server**
+|**Item**|**Value**|**Note**|
+|---|---|---|
+|Host IP|||
+|Domain Name|||
+|Username|||
+|Password|||
+
+### **5.2 Database**
+|**Item**|**Value**|**Note**|
+|---|---|---|
+|Host IP|||
+|Domain Name|||
+|Server Username|||
+|Server Password|||
+|DB Username|||
+|DB Password|||
+
+### **5.3 Other**
+|**Item**|**Value**|**Note**|
+|---|---|---|
+|Google Store Account|||
+|Apple Developer ID|||
+|Username|||
+|Password|||
+
+## **6 Reusable Codes**
+### **6.1 Modul User Progress Data**
+**6.1.1 Description**
+<p> Modul ini digunakan untuk menyimpan progress permainan pengguna dengan menentukan progress apa yang ingin disimpan.
+<br>Modul ini terdiri dari class bernama UserProgressData.cs
