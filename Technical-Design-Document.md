@@ -32,7 +32,7 @@ Pada game ini akan diimplementasikan fitur berikut.
 <br>**RAM**: 512MB
 
 ## ***2.2 Tools Used***
-|**Users**|**Tool**|**User**|
+|**Users**|**Tool**|**Use**|
 |-----|----|----|
 |Programmer|Java SDK|**jdk_v1.8.0 and jre_v1.8.0**|
 |Programmer|Unity|**Ver 2018.3.3f1**|
