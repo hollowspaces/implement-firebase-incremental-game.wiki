@@ -1,0 +1,65 @@
+# **Technical Design Document** **[Incremental Game]**
+
+## **Content Version History**
+
+| **Time** | **Ver** | **Author** | **Changes** |
+| --- | --- | --- | --- |
+| 12-09-2021 | 0.1 | Sri Puji Astuti | Pembuatan Incremental Game |
+| 30-09-2021 | 0.2 | Sri Puji Astuti | Penambahan fitur: local save dan load |
+| 01-10-2021 | 0.3 | Sri Puji Astuti | Pengimplementasian firebase untuk save dan load to cloud |
+
+## **Table of Content**
+
+## **1 Introduction**
+Incremental game, juga dikenal sebagai clicker game, game mengklik (di PC) atau tap game (di mobile), adalah video game yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. Kegiatan mengklik layar tersebut merupakan sistem grinding utama yang akan menghasilkan mata uang dan dapat digunakan pemain untuk meningkatkan tingkat perolehan mata uang. Selain dengan mengklik layer, game ini dilengkapi auto collect system dimana mata uang akan terkumpul secara otomatis 
+
+### **1.1 Purpose & Objective**
+Incremental game ini ditargetkan untuk pemain casual atau pemain yang memiliki kesibukan atau aktivitas yang padat sehingga memiliki waktu yang sedikit untuk bermain, tetapi mereka tetap ingin bermain game. Target utama dalam game ini yaitu untuk mengumpulkan gold sebanyak-banyaknya untuk mengunlock dan mengupgrade resource sehingga gold lebih cepat terkumpul dan pemain bisa mendapatkan achievement.
+
+### **1.2 Project Scope**
+Pada game ini akan diimplementasikan fitur berikut.
+1. Auto collect system
+2. Incremental tap untuk mendapatkan resource berupa gold
+3. Upgrade level 
+4. Unlock resource
+5. Achievement
+6. Local save dan load progress pemain
+7. Save dan load ke firebase
+
+## **2 Technical Overview**
+### **2.1 Target System Requirements**
+**Platform/OS**: Android 4.1 ‘Jelly Bean’ API Level 16
+<br>**RAM**: 512MB
+
+### **2.2 Tools Used**
+|**Users**|**Tool**|**User**|
+|-----|----|----|
+|Programmer|Java SDK|**jdk_v1.8.0 and jre_v1.8.0**|
+|Programmer|Unity|**Ver 2018.3.3f1**|
+
+### **2.3 Engines & Middleware**
+Incremental game dibuat dengan menggunakan Unity2D game engine, dengan mengimplementasikan firebase dan analytics.
+
+### **2.4 File Format**
+|**File Type**|**Extension**|**Description**|
+|---|---|---|
+|**Sprites**|.png|Image used in game|
+|**Code Script**|.cs|Game script|
+|**Audio (BGM)**|.mp3|Background music used in game|
+|**Audio (SFX)**|.wav|Sound effects used in game|
+
+### **2.5 Technical Code**
+**2.5.1 Technical Spesification**
+|**Type**|**Description**|
+|---|---|
+|**Platform**|Android Mobile|
+|**Programming Language**|C#|
+
+## **3 Technical Feature**
+### **3.1 Fitur Auto Collect System**
+Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebuah resource baru, ini dapat membuat pemain lelah atau bosan karena terlalu perlu waktu lama untuk mentap/mengklik layar.
+<br><br>**3.1.1 Solusi**
+<p>Membuat fungsi untuk mengaktifkan fitur auto collect pada script GameManager, kemudian memanggil fungsi tersebut pada fungsi Update, sehingga gold akan terkumpul setiap detiknya setiap game dimulai. Namun untuk menyeimbangkan permainan, gold yang terkumpul dikali dengan persentase tertentu.
+
+## **4 Technical Design**
+### **4.1 Class Diagram**
