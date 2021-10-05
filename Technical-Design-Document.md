@@ -13,10 +13,10 @@
 # **1 Introduction**
 Incremental game, juga dikenal sebagai clicker game, game mengklik (di PC) atau tap game (di mobile), adalah video game yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. Kegiatan mengklik layar tersebut merupakan sistem grinding utama yang akan menghasilkan mata uang dan dapat digunakan pemain untuk meningkatkan tingkat perolehan mata uang. Selain dengan mengklik layer, game ini dilengkapi auto collect system dimana mata uang akan terkumpul secara otomatis 
 
-## **1.1 Purpose & Objective**
+## ***1.1 Purpose & Objective***
 Incremental game ini ditargetkan untuk pemain casual atau pemain yang memiliki kesibukan atau aktivitas yang padat sehingga memiliki waktu yang sedikit untuk bermain, tetapi mereka tetap ingin bermain game. Target utama dalam game ini yaitu untuk mengumpulkan gold sebanyak-banyaknya untuk mengunlock dan mengupgrade resource sehingga gold lebih cepat terkumpul dan pemain bisa mendapatkan achievement.
 
-## **1.2 Project Scope**
+## ***1.2 Project Scope***
 Pada game ini akan diimplementasikan fitur berikut.
 1. Auto collect system
 2. Incremental tap untuk mendapatkan resource berupa gold
@@ -31,16 +31,16 @@ Pada game ini akan diimplementasikan fitur berikut.
 **Platform/OS**: Android 4.1 ‘Jelly Bean’ API Level 16
 <br>**RAM**: 512MB
 
-## **2.2 Tools Used**
+## ***2.2 Tools Used***
 |**Users**|**Tool**|**User**|
 |-----|----|----|
 |Programmer|Java SDK|**jdk_v1.8.0 and jre_v1.8.0**|
 |Programmer|Unity|**Ver 2018.3.3f1**|
 
-## **2.3 Engines & Middleware**
+## ***2.3 Engines & Middleware***
 Incremental game dibuat dengan menggunakan Unity2D game engine, dengan mengimplementasikan firebase dan analytics.
 
-## **2.4 File Format**
+## ***2.4 File Format***
 |**File Type**|**Extension**|**Description**|
 |---|---|---|
 |**Sprites**|.png|Image used in game|
@@ -48,27 +48,27 @@ Incremental game dibuat dengan menggunakan Unity2D game engine, dengan mengimple
 |**Audio (BGM)**|.mp3|Background music used in game|
 |**Audio (SFX)**|.wav|Sound effects used in game|
 
-## **2.5 Technical Code**
-###**2.5.1 Technical Spesification**
+## ***2.5 Technical Code***
+### **2.5.1 Technical Spesification**
 |**Type**|**Description**|
 |---|---|
 |**Platform**|Android Mobile|
 |**Programming Language**|C#|
 
 # **3 Technical Feature**
-## **3.1 Fitur Auto Collect System**
+## ***3.1 Fitur Auto Collect System***
 Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebuah resource baru, ini dapat membuat pemain lelah atau bosan karena terlalu perlu waktu lama untuk mentap/mengklik layar.
-<br><br>**3.1.1 Solusi**
+### **3.1.1 Solusi**
 <p>Membuat fungsi untuk mengaktifkan fitur auto collect pada script GameManager, kemudian memanggil fungsi tersebut pada fungsi Update, sehingga gold akan terkumpul setiap detiknya setiap game dimulai. Namun untuk menyeimbangkan permainan, gold yang terkumpul dikali dengan persentase tertentu.
 
 # **4 Technical Design**
-## **4.1 Class Diagram**
-![Class Diagram](https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/class-diagram-incremental-game.png)
-## **4.2 Activity Diagram**
-![Activity Diagram](https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-incremental-game.png)
+## ***4.1 Class Diagram***
+<img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/class-diagram-incremental-game.png" alt="Class Diagram" width="1080"><br>
+## ***4.2 Activity Diagram***
+<img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-incremental-game.png" alt="Activity Diagram" width="1080">
 
 # **5 Administrative Data**
-## **5.1 Server**
+## ***5.1 Server***
 |**Item**|**Value**|**Note**|
 |---|---|---|
 |Host IP|||
@@ -76,7 +76,7 @@ Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebu
 |Username|||
 |Password|||
 
-## **5.2 Database**
+## ***5.2 Database***
 |**Item**|**Value**|**Note**|
 |---|---|---|
 |Host IP|||
@@ -86,7 +86,7 @@ Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebu
 |DB Username|||
 |DB Password|||
 
-## **5.3 Other**
+## ***5.3 Other***
 |**Item**|**Value**|**Note**|
 |---|---|---|
 |Google Store Account|||
@@ -95,7 +95,7 @@ Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebu
 |Password|||
 
 # **6 Reusable Codes**
-## **6.1 Modul User Progress Data**
+## ***6.1 Modul User Progress Data***
 ### **6.1.1 Description**
 Modul ini digunakan untuk menyimpan progress permainan pengguna dengan menentukan progress apa yang ingin disimpan.
 <br>Modul ini terdiri dari class bernama UserProgressData.cs
@@ -103,17 +103,18 @@ Modul ini digunakan untuk menyimpan progress permainan pengguna dengan menentuka
 Untuk menggunakan modul ini, perlu ditentukan progress yang ingin disimpan. Kemudian, deklarasi variabel dalam class UserProgressData. Setelah itu, class UserProgressData dapat dipanggil, kemudian buat objek baru dari class tersebut. Objek yang sudah dibuat dapat digunakan sebagai objek yang menampung progress permainan.
 
 ## **6.2 Modul User Data Manager**
-### **6.2.1 Description**
+### ***6.2.1 Description***
 Modul ini digunakan untuk mengatur atau memanage data progress user pada script UserProgressData. Modul ini juga yang mengatur bagaimana progress user disimpan ke cloud. 
 <br>Modul ini terdiri dari class bernama UserDataManager.cs
 ### **6.2.2 How to Use**
 Untuk menggunakan modul ini, buat sebuah key di dalam class sebagai key data yang disimpan. Kemudian pada modul yang digunakan untuk mengatur gameplay seperti GameManager, ganti variabel progress pemain yang ingin disimpan dengan mengubahnya menjadi nama modul UserDataManager.
 
-## **6.3 Modul Analytics**
+## ***6.3 Modul Analytics***
 ### **6.3.1 Description**
 Modul ini digunakan untuk menyimpan history event dan user properties. Event digunakan sebagai data atau history ketika player melakukan suatu hal yang memiliki insight untuk developer. Sedangkan User Properties merupakan properti atau atribut yang melekat pada player selama progress player memainkan game tersebut dan lebih sering ditembakkan, tidak seperti event yang hanya sesekali.
 <br>Modul ini terdiri dari class bernama AnalyticsManager.cs
 ### **6.3.2 How to Use**
+Untuk menggunakan modul ini, yaitu dengan menambahkan fungsi event dan properti ke dalam class AnalyticsManager sehingga event dan property tersebut dapat ditembakkan, kemudian tambahkan class AnalyticsManager ke dalam method di class lainnya yang mengandung event dan juga user properties.
 
 # 7 Other Notes
 *Notes lain yang perlu dicatat dalam project yang ada.*
