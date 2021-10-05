@@ -96,6 +96,6 @@ Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebu
 
 ## **6 Reusable Codes**
 ### **6.1 Modul User Progress Data**
-**6.1.1 Description**
+### **6.1.1 Description**
 <p> Modul ini digunakan untuk menyimpan progress permainan pengguna dengan menentukan progress apa yang ingin disimpan.
 <br>Modul ini terdiri dari class bernama UserProgressData.cs
