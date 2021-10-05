@@ -1,4 +1,4 @@
-# **Technical Design Document** **[Incremental Game]**
+# **[Incremental Game]**
 
 ## **Content Version History**
 
