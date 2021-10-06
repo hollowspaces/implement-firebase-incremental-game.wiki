@@ -106,13 +106,10 @@ Tidak adanya fitur analytics akan menyulitkan developer untuk memantau aktivitas
 |DB Username|||
 |DB Password|||
 
-## ***5.3 Other***
-|**Item**|**Value**|**Note**|
+## ***5.3 Firebase***
+|**Project ID**|**Package**|**App ID**|
 |---|---|---|
-|Google Store Account|||
-|Apple Developer ID|||
-|Username|||
-|Password|||
+|incremental-game-puji|com.puji.incrementalgame|1:94128445076:android:9ab75e1df91890adda4681|
 
 # **6 Reusable Codes**
 ## ***6.1 Modul User Progress Data***
