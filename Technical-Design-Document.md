@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 12-09-2021 | 0.1 | Sri Puji Astuti | Pembuatan Incremental Game |
 | 30-09-2021 | 0.2 | Sri Puji Astuti | Penambahan fitur: local save dan load |
-| 01-10-2021 | 0.3 | Sri Puji Astuti | Pengimplementasian firebase untuk save dan load to cloud |
+| 01-10-2021 | 0.3 | Sri Puji Astuti | Pengimplementasian firebase untuk save dan load to cloud & setup analytics|
 
 # **Table of Content**
 
@@ -58,19 +58,32 @@ Incremental game dibuat dengan menggunakan Unity2D game engine, dengan mengimple
 # **3 Technical Feature**
 ## ***3.1 Fitur Auto Collect System***
 Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebuah resource baru, ini dapat membuat pemain lelah atau bosan karena terlalu perlu waktu lama untuk mentap/mengklik layar.
-### **3.1.1 Solusi 1**
+### **3.1.1 Solution 1**
 <p>Membuat fungsi untuk mengaktifkan fitur auto collect pada script GameManager, kemudian memanggil fungsi tersebut pada fungsi Update, sehingga gold akan terkumpul setiap detiknya setiap game dimulai. Namun untuk menyeimbangkan permainan, gold yang terkumpul dikali dengan persentase tertentu.
-### **3.1.2 Solusi 2**
-<p>Dengan menggunakan coroutine dimana parameter yang digunakan adalah fungsi courotine itu sendiri untuk menambahkan gold setiap detiknya.
+### **3.1.2 Solution 2**
+<p>Dengan menggunakan coroutine dimana parameter yang digunakan adalah fungsi coroutine itu sendiri untuk menambahkan gold setiap detiknya.
+### **3.1.3 Selected Implementation**
+<p>Solusi yang dipilih adalah solusi 1, karena dengan solusi tersebut lebih memudahkan dalam pengembangan game.
 
 ## ***3.2 Fitur Local Save dan Load***
 Game tidak memiliki fitur save dan load, ini membuat pemain tidak dapat menyimpan progress permainan mereka dan harus mengulang dari awal dimana posisi gold = 0.
 ### **3.2.1 Solusi 1**
 <p>Dengan membuat sebuah script dengan class yang nantinya digunakan untuk menyimpan progress pemain. Dan script untuk mengatur/memanage data user. Kemudian buat sebuah scene baru di Unity sebagai loading scene, kemudian menghubungkan scene tersebut dengan gameplay scene. Lalu buat juga script LoadingController untuk meload fungsi user data manager. Dan pada setiap variabel _totalGold, diganti menjadi class UserDataManager, sehingga progress gold dapat disimpan.
+### **3.2.2 Solusi 2**
+<p>Dengan langsung menerapkan cloud save and load pada game.
+### **3.2.3 Selected Implementation**
+<p>Solusi yang dipilih adalah solusi 1, karena memudahkan untuk pengecekan awal apakah progress permainan user sudah dapat disimpan.
+
+## ***3.3 Fitur Cloud Save dan Load dengan Setup Analytics***
+Tidak adanya fitur analytics akan menyulitkan developer untuk memantau aktivitas user dalam bermain seperti memantau event dan properties.
+### **3.3.1 Solusi 1**
+<p>Dengan mengimplementasikan firebase, maka perlu juga dibuat save dan load ke cloud. Kemudian nantinya dapat diimplementasikan firebase analytics yang dapat memantau aktivitas user ketika memainkan game.
+### **3.3.2 Selected Implementation**
+<p>Solusi yang dipilih adalah solusi 1, karena firebase sendiri adalah platform yang membantu membangun dan menjalankan aplikasi yang sukses dengan berbagai macam integrasi dan service yang disediakan di dalamnya.
 
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
-<img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/class-diagram-incremental-game.png" alt="Class Diagram" width="1080"><br>
+<img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/class-diagram-incremental-game-fix.png" alt="Class Diagram" width="1080"><br>
 ## ***4.2 Activity Diagram***
 <img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-incremental-game.png" alt="Activity Diagram" width="1080">
 
