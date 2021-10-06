@@ -58,8 +58,15 @@ Incremental game dibuat dengan menggunakan Unity2D game engine, dengan mengimple
 # **3 Technical Feature**
 ## ***3.1 Fitur Auto Collect System***
 Pada game, pengumpulan gold cenderung lama untuk mengupgrade dan mengunlock sebuah resource baru, ini dapat membuat pemain lelah atau bosan karena terlalu perlu waktu lama untuk mentap/mengklik layar.
-### **3.1.1 Solusi**
+### **3.1.1 Solusi 1**
 <p>Membuat fungsi untuk mengaktifkan fitur auto collect pada script GameManager, kemudian memanggil fungsi tersebut pada fungsi Update, sehingga gold akan terkumpul setiap detiknya setiap game dimulai. Namun untuk menyeimbangkan permainan, gold yang terkumpul dikali dengan persentase tertentu.
+### **3.1.2 Solusi 2**
+<p>Dengan menggunakan coroutine dimana parameter yang digunakan adalah fungsi courotine itu sendiri untuk menambahkan gold setiap detiknya.
+
+## ***3.2 Fitur Local Save dan Load***
+Game tidak memiliki fitur save dan load, ini membuat pemain tidak dapat menyimpan progress permainan mereka dan harus mengulang dari awal dimana posisi gold = 0.
+### **3.2.1 Solusi 1**
+<p>Dengan membuat sebuah script dengan class yang nantinya digunakan untuk menyimpan progress pemain. Dan script untuk mengatur/memanage data user. Kemudian buat sebuah scene baru di Unity sebagai loading scene, kemudian menghubungkan scene tersebut dengan gameplay scene. Lalu buat juga script LoadingController untuk meload fungsi user data manager. Dan pada setiap variabel _totalGold, diganti menjadi class UserDataManager, sehingga progress gold dapat disimpan.
 
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
