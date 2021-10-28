@@ -88,25 +88,7 @@ Tidak adanya fitur analytics akan menyulitkan developer untuk memantau aktivitas
 <img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-incremental-game.png" alt="Activity Diagram" width="1080">
 
 # **5 Administrative Data**
-## ***5.1 Server***
-|**Item**|**Value**|**Note**|
-|---|---|---|
-|Host IP|||
-|Domain Name|||
-|Username|||
-|Password|||
-
-## ***5.2 Database***
-|**Item**|**Value**|**Note**|
-|---|---|---|
-|Host IP|||
-|Domain Name|||
-|Server Username|||
-|Server Password|||
-|DB Username|||
-|DB Password|||
-
-## ***5.3 Firebase***
+## ***5.1 Firebase***
 |**Project ID**|**Package**|**App ID**|
 |---|---|---|
 |incremental-game-puji|com.puji.incrementalgame|1:94128445076:android:9ab75e1df91890adda4681|
