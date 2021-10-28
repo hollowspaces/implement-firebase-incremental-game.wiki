@@ -85,7 +85,7 @@ Tidak adanya fitur analytics akan menyulitkan developer untuk memantau aktivitas
 ## ***4.1 Class Diagram***
 <img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/class-diagram-incremental-game-fix.png" alt="Class Diagram" width="1080"><br>
 ## ***4.2 Activity Diagram***
-<img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-incremental-game.png" alt="Activity Diagram" width="1080">
+<img src="https://github.com/hollowspaces/implement-firebase-incremental-game/blob/master/diagram/activity-diagram-revisi.png" alt="Activity Diagram" width="1080">
 
 # **5 Administrative Data**
 ## ***5.1 Firebase***
